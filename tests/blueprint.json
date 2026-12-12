@@ -1,0 +1,6 @@
+{
+  "landingPage": "/",
+  "steps": [
+    { "step": "activatePlugin", "pluginPath": "taleemsquare-learning-widgets/taleemsquare-learning-widgets.php" }
+  ]
+}

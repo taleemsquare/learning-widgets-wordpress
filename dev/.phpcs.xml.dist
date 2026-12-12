@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<ruleset name="TSLW">
+	<description>Plugin ruleset.</description>
+	<file>../plugin/taleemsquare-learning-widgets</file>
+	<exclude-pattern>*/assets/*</exclude-pattern>
+	<rule ref="WordPress.Files.FileName"><exclude-pattern>*/editor.asset.php</exclude-pattern></rule>
+	<arg name="extensions" value="php"/>
+	<arg value="ps"/>
+	<config name="testVersion" value="7.4-"/>
+	<config name="minimum_wp_version" value="6.5"/>
+	<rule ref="WordPress"/>
+	<rule ref="WordPress-Extra"/>
+	<rule ref="WordPress-Docs"/>
+	<rule ref="PHPCompatibilityWP"/>
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array"><element value="taleemsquare-learning-widgets"/></property>
+		</properties>
+	</rule>
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array"><element value="tslw"/><element value="TSLW"/></property>
+		</properties>
+	</rule>
+</ruleset>

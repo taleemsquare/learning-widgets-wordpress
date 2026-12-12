@@ -1,0 +1,25 @@
+/* Math & Reading Widgets by TaleemSquare. License: GPL-2.0-or-later */
+.tslw-widget {
+	margin: 1.5em 0;
+	max-width: 100%;
+}
+.tslw-credit,
+.tslw-cta {
+	font-size: 0.85em;
+	margin: 0.5em 0 0;
+}
+.tslw-cta[hidden],
+.tslw-cta a[hidden] {
+	display: none;
+}
+.tslw-credit {
+	text-align: right;
+}
+.tslw-error {
+	border: 1px solid #b32d2e;
+	padding: 0.5em 0.75em;
+}
+.tslw-fallback {
+	color: #50575e;
+	font-size: 0.9em;
+}

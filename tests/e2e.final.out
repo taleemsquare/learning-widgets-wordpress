@@ -1,0 +1,56 @@
+PASS admin login works http://127.0.0.1:9400/wp-admin/
+PASS visitor is logged out 
+PASS shortcode renders fraction-calculator {"found":true,"tag":"ts-fraction-calculator","rendered":true,"attrib":false}
+PASS shortcode renders percentage-calculator {"found":true,"tag":"ts-percentage-calculator","rendered":true,"attrib":false}
+PASS shortcode renders multiplication-table {"found":true,"tag":"ts-multiplication-table","rendered":true,"attrib":false}
+PASS shortcode renders multiplication-practice {"found":true,"tag":"ts-multiplication-practice","rendered":true,"attrib":false}
+PASS shortcode renders math-practice {"found":true,"tag":"ts-math-practice","rendered":true,"attrib":false}
+PASS shortcode renders algebra-practice {"found":true,"tag":"ts-algebra-practice","rendered":true,"attrib":false}
+PASS shortcode renders daily-challenge {"found":true,"tag":"ts-daily-challenge","rendered":true,"attrib":false}
+PASS shortcode renders reading-quiz {"found":true,"tag":"ts-reading-quiz","rendered":true,"attrib":false}
+PASS shortcode renders grammar-quiz {"found":true,"tag":"ts-grammar-quiz","rendered":true,"attrib":false}
+PASS shortcode renders vocabulary-practice {"found":true,"tag":"ts-vocabulary-practice","rendered":true,"attrib":false}
+PASS shortcode renders english-practice {"found":true,"tag":"ts-english-practice","rendered":true,"attrib":false}
+PASS shortcode renders worksheet-generator {"found":true,"tag":"ts-worksheet-generator","rendered":true,"attrib":false}
+PASS shortcode renders readiness-checker {"found":true,"tag":"ts-readiness-checker","rendered":true,"attrib":false}
+PASS shortcode renders study-planner {"found":true,"tag":"ts-study-planner","rendered":true,"attrib":false}
+PASS shortcode renders match-game {"found":true,"tag":"ts-match-game","rendered":true,"attrib":false}
+PASS shortcode renders support-checker {"found":true,"tag":"ts-support-checker","rendered":true,"attrib":false}
+PASS shortcode renders tutoring-cost {"found":true,"tag":"ts-tutoring-cost","rendered":true,"attrib":false}
+PASS shortcodes: no console errors/warnings 
+PASS shortcodes: only local requests 127.0.0.1:9400
+PASS visitor sees nothing for unknown type; no script injection 
+PASS count=999 rejected, topic invalid dropped 
+PASS accent/theme/seed attrs pass through 
+PASS no credit link by default 
+PASS fraction calculator computes 3/4 + 1/6 = 11/12 Answer11/12Show the stepsUse a common denominator. The least common multiple of 
+PASS math practice shows worked answer 
+PASS multiplication table grid 
+PASS block page renders 4 widgets [{"t":"fraction-calculator","ok":true,"cls":"tslw-widget wp-block-taleemsquare-learning-widgets-widget"},{"t":"readiness-checker","ok":true,"cls":"tslw-widget wp-block-taleemsquare-learning-widgets-widget"},{"t":"match-game","ok":true,"cls":"tslw-widget wp-block-taleemsquare-learning-widgets-widget"},{"t":"reading-quiz","ok":true,"cls":"tslw-widget wp-block-taleemsquare-learning-widgets-widget"}]
+PASS block attrs applied (accent/passage) 
+PASS blocks: no console errors 
+PASS plain page: no plugin scripts/styles 
+PASS plain page: no console errors 
+PASS settings page loads 
+PASS opt-ins default off 
+PASS settings form has nonce 
+PASS settings saved 
+PASS settings: no console errors 
+PASS editor sees hint for unknown widget type 
+PASS credit link appears exactly once 
+PASS default accent applied 
+PASS CTA hidden before result 
+PASS skills check finished 
+PASS parent link visible after result 
+PASS parent link is math assessment with utm_source=wordpress_plugin and no personal data https://taleemsquare.com/free-math-assessment?utm_source=wordpress_plugin&utm_medium=referral&utm_campaign=opensource_widgets&utm_content=skills_check_math
+PASS only one parent link visible 
+PASS front end with options: no console errors 
+PASS block registered in editor 
+PASS block inserted and placeholder rendered 
+PASS widget picker visible in block inspector labels=1 sidebar=true
+PASS inspector shows reading-quiz controls (passage, spelling) Widget type;Accent colour (for example #0f766e);Theme;Number of questions;Difficulty (1 to 3);Seed (same questions for everyone);Mode;Heading;Spelling;Reading passage;Grade (0 is kindergarten)
+PASS block serialises as dynamic block comment <!-- wp:taleemsquare-learning-widgets/widget {"type":"reading-quiz","passage":"the-bridge-team"} /-->
+PASS editor: no console errors from plugin requestfailed: blob:http://127.0.0.1:9400/72a8d2a1-2788-4e5e-87d0-6ddd09f1ddc3 | requestfailed: https://s.w.org/images/block-editor/welcome-canvas.gif
+EDITOR other console messages: 3
+
+53/53 passed
